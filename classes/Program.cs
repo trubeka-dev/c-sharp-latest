@@ -12,7 +12,7 @@ namespace classes
             Calculator app = new Calculator();
             app.lichn = 5;
             Calculator.obsh = 10;
-            Console.WriteLine(app.lichn + app2.lichn);
+            Console.WriteLine($"{app.lichn} + {app2.lichn} + {Calculator.obsh}");
         }
     }
     class Calculator
