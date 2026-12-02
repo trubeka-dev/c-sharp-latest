@@ -9,7 +9,6 @@ namespace Eenum
             Console.WriteLine(string.Join(" ", seasons));
             Seasons WinterSpring = Seasons.Winter | Seasons.Spring;
             Seasons all = WinterSpring | Seasons.Summer | Seasons.Autumn;
-            Console.WriteLine(all);
             Console.WriteLine(WinterSpring);
             Console.WriteLine($"SummerAutumn: {all ^ WinterSpring}");
         }
