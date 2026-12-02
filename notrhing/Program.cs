@@ -22,7 +22,17 @@ namespace notrhing
             Figure figure = new Figure();
             figure.GetDescription(); // figure - класс фигура
             obj1.GetDescription(); // obj1 - класс круг
+
+            string type = Enum.GetName(typeof(Season), -1);
+            Console.WriteLine(type);
         }
+    }
+    enum Season
+    {
+        Winter,
+        Spring,
+        Summer,
+        Autumn
     }
     public class Figure
     {
